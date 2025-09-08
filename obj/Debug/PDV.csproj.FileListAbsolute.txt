@@ -1,0 +1,12 @@
+F:\0. 3D\Maze\MEGA\C#\PDV\bin\Debug\PDV.exe.config
+F:\0. 3D\Maze\MEGA\C#\PDV\bin\Debug\PDV.exe
+F:\0. 3D\Maze\MEGA\C#\PDV\bin\Debug\PDV.pdb
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.csproj.AssemblyReference.cache
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.frmPrincipal.resources
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.Properties.Resources.resources
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.csproj.GenerateResource.cache
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.csproj.CoreCompileInputs.cache
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.exe
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.pdb
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.exe.config
+F:\0. 3D\Maze\MEGA\C#\PDV\obj\Debug\PDV.cadastro.FrmFuncionario.resources
